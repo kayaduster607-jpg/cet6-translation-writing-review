@@ -1,0 +1,4 @@
+interface:
+  display_name: "六级翻译写作批改"
+  short_description: "按六级标准批改翻译与作文，整体估分、逐句解释错误并整理完整修改稿"
+  default_prompt: "请使用 $cet6-translation-writing-review，按六级标准批改我的题目和答案，先整体估分，再逐句解释错误、给出改写并整理全文，区分必改错误与可选优化。"
